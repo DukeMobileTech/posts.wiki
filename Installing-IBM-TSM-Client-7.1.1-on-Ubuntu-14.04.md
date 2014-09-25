@@ -1,5 +1,4 @@
-* Download the client RPMs that are compatible with your system (Linux x86_64) for the client software from [IBM](https://www-304.ibm.com/support/docview.wss?uid=swg21239415)
-Create a directory to download the software to and navigate to it.
+* Download the client RPMs that are compatible with your system (Linux x86_64) for the client software from [IBM](https://www-304.ibm.com/support/docview.wss?uid=swg21239415). Create a directory to download the software to and navigate to it.
 
 ```
 $ mkdir tsm
@@ -147,3 +146,9 @@ ps -e | grep dsmcad
 to ensure that the TSM Scheduler process is running in the background.
 
 * Navigate to /var/log/tsm and open the dsmsched.log file and check when the next scheduled back is to be done. If the scheduler is able to connect to the server, file will have a print of the next schedule that was configured in the TSM Server.
+
+## Resources 
+* [UF](https://open-systems.ufl.edu/ubuntu_client)
+* [Azalea Says](http://azaleasays.com/2010/07/15/install-ibm-tsm-client-on-ubuntu-amd64/)
+* [Shell Hacks](http://www.shellhacks.com/en/HowTo-Install-TSM-Client-on-CentOS-RHEL)
+* [IBM](http://www-01.ibm.com/support/knowledgecenter/api/content/SSGSG7_7.1.1/com.ibm.itsm.client.doc/t_inst_linuxx86client.html#t_inst_linuxx86client)
