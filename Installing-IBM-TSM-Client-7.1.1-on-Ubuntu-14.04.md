@@ -91,7 +91,7 @@ $ cd /var/log/
 $ sudo mkdir tsm
 $ sudo chown -R user:root tsm
 $ sudo chmod 755 tsm
-
+```
 * Run
 ```
 $ ldd /usr/bin/dsmc
@@ -105,7 +105,7 @@ $ sudo apt-get install ia32-libs
 $ ldd /usr/bin/dsmc
 ```
 If any is missing do the following:
-``
+```
 $ sudo vim /etc/ld.so.conf.d/tsm.conf
 ```
 Add the following lines to the file and then save it:
